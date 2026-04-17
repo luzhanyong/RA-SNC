@@ -161,7 +161,24 @@ python -m pytest tests/test_rounding.py -v
 ## 致谢
 
 本算法基于以下论文提出的舍入技巧：
-- SNC (Shortest Processing Time rule for Non-dominant jobs and Certain groups)
+
+[@PENG2025103588] PBR: An efficient rounding and branch-and-bound-based task offloading approach for Low Earth Orbit Satellite Edge Computing. *Journal of Systems Architecture*, 168: 103588, 2025. DOI: [10.1016/j.sysarc.2025.103588](https://doi.org/10.1016/j.sysarc.2025.103588)
+
+**BibTeX引用：**
+
+```bibtex
+@article{PENG2025103588,
+  title = {PBR: An efficient rounding and branch-and-bound-based task offloading approach for Low Earth Orbit Satellite Edge Computing},
+  journal = {Journal of Systems Architecture},
+  volume = {168},
+  pages = {103588},
+  year = {2025},
+  issn = {1383-7621},
+  doi = {https://doi.org/10.1016/j.sysarc.2025.103588},
+  url = {https://www.sciencedirect.com/science/article/pii/S1383762125002607},
+  author = {Qinglan Peng and Zhanyong Lu and Yong Jin and Xifeng Xu and Xin Peng and Jingbo Zhong and Chenlu Wu and Mengqi Yu}
+}
+```
 
 ## 许可
 
